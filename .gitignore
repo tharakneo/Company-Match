@@ -1,0 +1,17 @@
+.env
+.DS_Store
+*.pyc
+__pycache__/
+.vscode/
+.idea/
+*.egg-info/
+dist/
+build/
+
+# Real CRM / alumni data: never commit
+data/
+venv/
+.venv/
+*.xlsx
+*.csv
+*.pptx
